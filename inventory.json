@@ -1,7 +1,7 @@
 {
   "dealership": "Volkswagen Of Kamloops",
-  "generated_at": "2026-11-18T21:08:23",
-  "vehicle_count": 79,
+  "generated_at": "2026-12-09T20:41:20",
+  "vehicle_count": 83,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -479,17 +479,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Atlas Cross Sport Highline 4MOTION",
-      "vin": "1V2BC2CA7TC237781",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/392ccd582467.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
-      "condition": "new",
-      "price": 62319.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Volkswagen Atlas Cross Sport Execline 4MOTION",
       "vin": "1V2FC2CA2TC240413",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/739ba3be46b8.html",
@@ -497,18 +486,7 @@
       "make": "Volkswagen",
       "model": "Atlas Cross Sport",
       "condition": "new",
-      "price": 65619.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Atlas Cross Sport Execline 4MOTION",
-      "vin": "1V2FC2CA3TC240503",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/b822a936347b.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
-      "condition": "new",
-      "price": 64819.0,
+      "price": 65819.0,
       "price_currency": "CAD"
     },
     {
@@ -534,17 +512,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Atlas Execline 4MOTION",
-      "vin": "1V2FN2CAXTC558452",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/a584c8fcfd48.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Atlas",
-      "condition": "new",
-      "price": 65919.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Volkswagen Golf R R Black Edition 4MOTION",
       "vin": "WVWKF7CD1TW301750",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/ad59421ef520.html",
@@ -552,18 +519,7 @@
       "make": "Volkswagen",
       "model": "Golf R",
       "condition": "new",
-      "price": 57819.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Jetta Sedan Trendline",
-      "vin": "3VWCW7BU8TM067237",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/d3c20fe18aeb.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new",
-      "price": 31719.0,
+      "price": 58019.0,
       "price_currency": "CAD"
     },
     {
@@ -574,40 +530,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 42119.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Trendline 4MOTION",
-      "vin": "3VVBR7RM0TM083333",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/44c1a41fe8af.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 41719.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Comfortline 4MOTION",
-      "vin": "3VVER7RM9TM084655",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/d04c7afda192.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 45219.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Trendline 4MOTION",
-      "vin": "3VVBR7RMXTM099202",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/45c624617792.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 41719.0,
+      "price": 42319.0,
       "price_currency": "CAD"
     },
     {
@@ -618,7 +541,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new",
-      "price": 41719.0,
+      "price": 41919.0,
       "price_currency": "CAD"
     },
     {
@@ -629,7 +552,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new",
-      "price": 49219.0,
+      "price": 49419.0,
       "price_currency": "CAD"
     },
     {
@@ -640,7 +563,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new",
-      "price": 49719.0,
+      "price": 49919.0,
       "price_currency": "CAD"
     },
     {
@@ -655,6 +578,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Volkswagen Atlas Execline 4MOTION",
+      "vin": "1V2F53DH5VC517148",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/379a9ad97906.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "new",
+      "price": 69619.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volkswagen Atlas Comfortline 4MOTION",
+      "vin": "1V2A53DH7VC517176",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/8928982a23ce.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "new",
+      "price": 58719.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Volkswagen Jetta GLI GLI",
       "vin": "3VW2M7BU0VM005559",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/8ed82832cb5f.html",
@@ -662,7 +607,7 @@
       "make": "Volkswagen",
       "model": "Jetta GLI",
       "condition": "new",
-      "price": 40919.0,
+      "price": 41119.0,
       "price_currency": "CAD"
     },
     {
@@ -673,7 +618,7 @@
       "make": "Volkswagen",
       "model": "Jetta GLI",
       "condition": "new",
-      "price": 41419.0,
+      "price": 41619.0,
       "price_currency": "CAD"
     },
     {
@@ -684,18 +629,7 @@
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "new",
-      "price": 36119.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Volkswagen Jetta Comfortline",
-      "vin": "3VWEW7BU1VM005822",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/10e6a0c3978a.html",
-      "year": 2027,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new",
-      "price": 34519.0,
+      "price": 36319.0,
       "price_currency": "CAD"
     },
     {
@@ -706,18 +640,18 @@
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "new",
-      "price": 36619.0,
+      "price": 36819.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Volkswagen Jetta Comfortline",
-      "vin": "3VWSW7BU3VM018574",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/c4755fce4ccf.html",
+      "vin": "3VWEW7BU4VM024946",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/7661e4a7c847.html",
       "year": 2027,
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "new",
-      "price": 36619.0,
+      "price": 34719.0,
       "price_currency": "CAD"
     },
     {
@@ -728,7 +662,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 44619.0,
+      "price": 44819.0,
       "price_currency": "CAD"
     },
     {
@@ -739,7 +673,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 45119.0,
+      "price": 45319.0,
       "price_currency": "CAD"
     },
     {
@@ -750,7 +684,62 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 40919.0,
+      "price": 41119.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volkswagen Taos Comfortline 4MOTION",
+      "vin": "3VVUD7B26VM030722",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/5898ba8fe57c.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 41119.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volkswagen Taos Comfortline 4MOTION",
+      "vin": "3VVUD7B28VM030947",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/c4d824329ee8.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 41119.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volkswagen Taos Trendline 4MOTION",
+      "vin": "3VV8D7B28VM030660",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/eef57b6973de.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 37519.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volkswagen Taos Comfortline 4MOTION",
+      "vin": "3VVUD7B29VM030780",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/ef4899f6d455.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 41119.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volkswagen Taos Highline 4MOTION",
+      "vin": "3VV4D7B20VM032935",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/b38510b24bab.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 45319.0,
       "price_currency": "CAD"
     },
     {
@@ -765,6 +754,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Volkswagen Taos Comfortline Black 4MOTION",
+      "vin": "3VV2D7B26VM031229",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/4d3f0d62788a.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 43819.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Volkswagen Tiguan Comfortline R-Line Black Edition 4MOTION",
       "vin": "3VVGR7RM8VM006444",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/63faef8e4f23.html",
@@ -772,7 +772,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new",
-      "price": 50519.0,
+      "price": 50719.0,
       "price_currency": "CAD"
     },
     {
@@ -794,7 +794,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new",
-      "price": 47519.0,
+      "price": 47719.0,
       "price_currency": "CAD"
     },
     {
@@ -853,25 +853,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Volkswagen Tiguan Highline Turbo R-Line 4MOTION",
-      "vin": "3VVUW7RM1VM017152",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/0584782788a4.html",
+      "name": "2027 Volkswagen Tiguan Comfortline 4MOTION",
+      "vin": "3VVMR7RM8VM019892",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/488f9e98f984.html",
       "year": 2027,
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new",
-      "price": 55519.0,
+      "price": 47719.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Volkswagen Tiguan Highline Turbo R-Line 4MOTION",
-      "vin": "3VVUW7RM7VM011856",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/10738b5c9141.html",
+      "name": "2027 Volkswagen Tiguan Comfortline 4MOTION",
+      "vin": "3VVMR7RM7VM020886",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/88c3304a0167.html",
       "year": 2027,
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new",
-      "price": 55519.0,
+      "price": 47719.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volkswagen Tiguan Comfortline R-Line Black Edition 4MOTION",
+      "vin": "3VVGR7RM1VM021772",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/883511244940.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "new",
+      "price": 50219.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volkswagen Tiguan Comfortline R-Line Black Edition 4MOTION",
+      "vin": "3VVGR7RMXVM024041",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/abf1ec1e7be8.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "new",
+      "price": 49719.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volkswagen Tiguan Comfortline 4MOTION",
+      "vin": "3VVMR7RM6VM025514",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/b4f858f24069.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "new",
+      "price": 47719.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volkswagen Tiguan Comfortline R-Line Black Edition 4MOTION",
+      "vin": "3VVGR7RM5VM023539",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/new/e24a021f1dd6.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "new",
+      "price": 50219.0,
       "price_currency": "CAD"
     }
   ]
