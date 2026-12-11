@@ -1,7 +1,7 @@
 {
   "dealership": "Volkswagen Of Kamloops",
-  "generated_at": "2026-12-09T20:41:20",
-  "vehicle_count": 83,
+  "generated_at": "2026-12-10T17:13:17",
+  "vehicle_count": 85,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -17,14 +17,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Toyota Sienna SE 8-Passenger V6",
-      "vin": "5TDXZ3DC5HS820027",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/7420b7c83219.html",
-      "year": 2017,
-      "make": "Toyota",
-      "model": "Sienna",
+      "name": "2018 Dodge Grand Caravan Passenger Van CVP / SXT",
+      "vin": "2C4RDGBG8JR203658",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/719cc61a9963.html",
+      "year": 2018,
+      "make": "Dodge",
+      "model": "Grand Caravan",
       "condition": "used",
-      "price": 25998.0,
+      "price": 15998.0,
       "price_currency": "CAD"
     },
     {
@@ -39,17 +39,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Ford Escape SE - FWD",
-      "vin": "1FMCU0GD9JUB57557",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/9d5f88d7d629.html",
-      "year": 2018,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 13998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Honda HR-V Touring-HS 4WD",
       "vin": "3CZRU6H9XKM106628",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/923398d457c7.html",
@@ -57,7 +46,7 @@
       "make": "Honda",
       "model": "HR-V",
       "condition": "used",
-      "price": 25998.0,
+      "price": 24997.0,
       "price_currency": "CAD"
     },
     {
@@ -72,7 +61,18 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Subaru Impreza 4Dr Sport CVT",
+      "name": "2019 Mazda CX-5 GT AWD 2.5L I4 T at",
+      "vin": "JM3KFBDY7K0564600",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/d443412d8a7b.html",
+      "year": 2019,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "used",
+      "price": 22998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Subaru Impreza Sport AWD",
       "vin": "4S3GTAE6XK3733781",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/8a1633d7c096.html",
       "year": 2019,
@@ -83,7 +83,18 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Volkswagen Tiguan Highline 2.0T 8sp at w/Tip 4M",
+      "name": "2019 Volkswagen Atlas Comfortline 3.6L 8sp at w/Tip 4MOTION",
+      "vin": "1V2LR2CA7KC503110",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/196b0b65645b.html",
+      "year": 2019,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "used",
+      "price": 17998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Volkswagen Tiguan Highline 4MOTION",
       "vin": "3VV4B7AX8KM192849",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/8c577ea8cb1a.html",
       "year": 2019,
@@ -127,17 +138,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Toyota Tacoma Double Cab 4x4 Double Cab Short Bed V6 6A",
-      "vin": "5TFDZ5BN0LX049112",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/0a4e53e1c5bc.html",
-      "year": 2020,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "used",
-      "price": 42998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Mercedes-Benz GLS 4MATIC SUV",
       "vin": "4JGFF5KE7MA556574",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/4b1aa0ab9534.html",
@@ -168,6 +168,17 @@
       "model": "Atlas Cross Sport",
       "condition": "used",
       "price": 38997.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Buick Encore GX Gx Preferred AWD",
+      "vin": "KL4MMCSL1NB059191",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/34ddf6b27237.html",
+      "year": 2022,
+      "make": "Buick",
+      "model": "Encore GX",
+      "condition": "used",
+      "price": 19998.0,
       "price_currency": "CAD"
     },
     {
@@ -204,6 +215,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Volkswagen Tiguan Comfortline R-Line Black 2.0T 8sp at w/Tip 4M",
+      "vin": "3VV8B7AX5NM079432",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/4d5e063abfeb.html",
+      "year": 2022,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 28998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Volkswagen Tiguan Comfortline R-Line Black 2.0T 8sp at w/Tip 4M",
+      "vin": "3VV8B7AX6NM081092",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/27bf56051239.html",
+      "year": 2022,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 28998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Land Rover Range Rover Velar P250 S",
+      "vin": "SALYJ2EX2PA353662",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/19745943a3c3.html",
+      "year": 2023,
+      "make": "Land",
+      "model": "Rover Range Rover Velar P250 S",
+      "condition": "used",
+      "price": 35998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Lincoln Corsair Base AWD",
       "vin": "5LMCJ1DA8PUL03266",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/8d75b4cac364.html",
@@ -226,7 +270,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Volkswagen Atlas Highline 3.6L 8sp at w/Tip 4MOTION",
+      "name": "2023 Volkswagen Atlas Highline 4MOTION",
       "vin": "1V2SR2CA1PC507219",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/1cd91ef31fb5.html",
       "year": 2023,
@@ -237,7 +281,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Volkswagen Taos Comfortline 1.5T 7sp at DSG w/ Tip 4M",
+      "name": "2023 Volkswagen Taos Comfortline 4MOTION",
       "vin": "3VVVX7B27PM380536",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/2fa933ad0c8a.html",
       "year": 2023,
@@ -266,7 +310,7 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "used",
-      "price": 39997.0,
+      "price": 38997.0,
       "price_currency": "CAD"
     },
     {
@@ -288,11 +332,11 @@
       "make": "Volkswagen",
       "model": "Atlas Cross Sport",
       "condition": "used",
-      "price": 48998.0,
+      "price": 44997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Volkswagen Jetta Sedan Comfortline 1.5 T 8Sp at w/Tip",
+      "name": "2024 Volkswagen Jetta Sedan Comfortline Sport Package",
       "vin": "3VWSM7BU1RM025325",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/bea520bef90f.html",
       "year": 2024,
@@ -314,18 +358,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Volkswagen Tiguan Comfortline 2.0T 8sp at w/Tip 4M",
-      "vin": "3VV2B7AX8RM122253",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/f3a32d1338ee.html",
-      "year": 2024,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 29998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen Atlas Comfortline 2.0 TSI 4MOTION",
+      "name": "2025 Volkswagen Atlas Comfortline 4MOTION",
       "vin": "1V2LR2CA8SC538528",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/d17ae6e6da6d.html",
       "year": 2025,
@@ -333,17 +366,6 @@
       "model": "Atlas",
       "condition": "used",
       "price": 46998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen ID. Buzz 1st Edition 4MOTION",
-      "vin": "WVG6YVEB8SH038568",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/d1c2f4a4f55d.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "ID. Buzz",
-      "condition": "used",
-      "price": 66998.0,
       "price_currency": "CAD"
     },
     {
@@ -355,17 +377,6 @@
       "model": "Jetta",
       "condition": "used",
       "price": 29998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen Taos Comfortline Black Edition 4MOTION",
-      "vin": "3VV2C7B20SM042483",
-      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/be72a34732b8.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 30998.0,
       "price_currency": "CAD"
     },
     {
@@ -391,7 +402,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota 4Runner ",
+      "name": "2026 Toyota 4Runner TRD Sport",
       "vin": "JTEVA5BR2T5091819",
       "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/66e3ad58d3d2.html",
       "year": 2026,
@@ -421,6 +432,17 @@
       "model": "Atlas Cross Sport",
       "condition": "used",
       "price": 59995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volkswagen Atlas Execline 2.0 TSI 4MOTION",
+      "vin": "1V2FN2CA1TC556170",
+      "url": "https://willyml1979-dotcom.github.io/volkswagen-of-kamloops-mirror/used/4d2badf3f269.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "used",
+      "price": 59998.0,
       "price_currency": "CAD"
     },
     {
